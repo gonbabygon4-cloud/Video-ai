@@ -1,0 +1,165 @@
+{
+  "rigComponent": "src/components/StickmanRig.tsx",
+  "baseDimensions": {
+    "torsoLength": 68,
+    "headRadius": 34,
+    "upperArmLength": 42,
+    "forearmLength": 42,
+    "thighLength": 48,
+    "shinLength": 48,
+    "limbWidth": 11,
+    "footLength": 18,
+    "fistRadius": 9
+  },
+  "characters": {
+    "itadori": {
+      "displayName": "Itadori Yuji",
+      "series": "Jujutsu Kaisen",
+      "component": "src/components/characters/Itadori.tsx",
+      "style": "High-speed close-quarters martial artist; closes distance fast, minimal ranged attacks.",
+      "visuals": {
+        "headColor": "#ffffff",
+        "hairColor": "#ee9ca0",
+        "undercutColor": "#111111",
+        "accentColor": "#d63b3b",
+        "energyColor": "#38bdf8"
+      },
+      "skills": [
+        {
+          "id": "combo_rush",
+          "name": "Liên hoàn đấm / Cận chiến tốc độ cao",
+          "range": "close",
+          "vfx": ["speedLines.dash", "screenShake.light"],
+          "hitStop": "jabFrames"
+        },
+        {
+          "id": "manji_kick",
+          "name": "Manji Kick",
+          "range": "close",
+          "vfx": ["motionSmear", "screenShake.medium"],
+          "hitStop": "heavyFrames"
+        },
+        {
+          "id": "divergent_fist",
+          "name": "Phân Kính Quyền (Divergent Fist)",
+          "range": "close",
+          "description": "Two-beat delayed impact with blue cursed energy shockwave.",
+          "vfx": ["shockwave.standard", "impactFrame.flashCyan", "screenShake.medium"],
+          "hitStop": "heavyFrames"
+        },
+        {
+          "id": "black_flash",
+          "name": "Hắc Thiểm (Black Flash)",
+          "range": "close",
+          "description": "Black-red lightning burst with high-contrast inverted impact frame.",
+          "vfx": ["impactFrame.blackFlash", "shockwave.climax", "screenShake.heavy"],
+          "hitStop": "climaxFrames"
+        }
+      ]
+    },
+    "naruto": {
+      "displayName": "Naruto Uzumaki",
+      "series": "Naruto",
+      "component": "src/components/characters/Naruto.tsx",
+      "style": "Versatile ninja mixing clones, projectiles, and spiraling chakra finishing moves.",
+      "visuals": {
+        "headColor": "#ffffff",
+        "hairColor": "#facc15",
+        "headbandColor": "#2563eb",
+        "jacketColor": "#f97316",
+        "energyColor": "#38bdf8"
+      },
+      "skills": [
+        {
+          "id": "shadow_clone",
+          "name": "Ảnh Phân Thân (Shadow Clone Jutsu)",
+          "range": "mid",
+          "description": "White smoke puff spawning multiple StickmanRig clones.",
+          "vfx": ["smokePuff", "speedLines.dash"]
+        },
+        {
+          "id": "kunai_shuriken",
+          "name": "Phóng Kunai / Shuriken",
+          "range": "long",
+          "vfx": ["speedLines.dash"]
+        },
+        {
+          "id": "rasengan",
+          "name": "Rasengan",
+          "range": "close",
+          "description": "Spinning blue chakra orb on front hand with heavy knockback.",
+          "vfx": ["shockwave.standard", "impactFrame.flashCyan", "screenShake.medium"],
+          "hitStop": "heavyFrames"
+        },
+        {
+          "id": "rasenshuriken",
+          "name": "Rasenshuriken",
+          "range": "long",
+          "description": "Huge spinning wind shuriken creating vortex shockwave.",
+          "vfx": ["shockwave.climax", "speedLines.extreme", "screenShake.heavy"],
+          "hitStop": "climaxFrames"
+        },
+        {
+          "id": "kurama_mode",
+          "name": "Kurama Mode (Tùy chọn cao trào)",
+          "range": "all",
+          "description": "Golden-orange chakra aura overlay for climax sequences.",
+          "vfx": ["auraGoldOrange", "shockwave.climax"]
+        }
+      ]
+    },
+    "luffy": {
+      "displayName": "Monkey D. Luffy",
+      "series": "One Piece",
+      "component": "src/components/characters/Luffy.tsx",
+      "style": "Elastic brawler leveraging extreme arm stretch, speed bursts, and giant Haki finishers.",
+      "visuals": {
+        "headColor": "#ffffff",
+        "hatColor": "#f2cb64",
+        "hatBandColor": "#c92a2a",
+        "vestColor": "#dc2626",
+        "sashColor": "#facc15"
+      },
+      "skills": [
+        {
+          "id": "gomu_pistol",
+          "name": "Gomu Gomu no Pistol / Jet Pistol",
+          "range": "long",
+          "description": "Uses LimbAngles.stretch (2.2x-3.0x) to snap a long-range punch.",
+          "vfx": ["speedLines.dash", "screenShake.medium"],
+          "hitStop": "heavyFrames"
+        },
+        {
+          "id": "gomu_gatling",
+          "name": "Gomu Gomu no Gatling",
+          "range": "mid",
+          "description": "Rapid multi-arm smear flurry.",
+          "vfx": ["speedLines.extreme", "screenShake.medium"]
+        },
+        {
+          "id": "gear_2",
+          "name": "Gear 2",
+          "range": "close",
+          "description": "Steam wisps and ultra-fast dash teleport cuts.",
+          "vfx": ["steamPuff", "whipPan.fast"]
+        },
+        {
+          "id": "gear_3",
+          "name": "Gear 3 (Giant Fist)",
+          "range": "mid",
+          "description": "Enlarged fist scale multiplier for massive ground crack impact.",
+          "vfx": ["groundCrack.heavy", "shockwave.climax", "screenShake.heavy"],
+          "hitStop": "climaxFrames"
+        },
+        {
+          "id": "gear_4_haki",
+          "name": "Gear 4 / Haki Vũ Trang & Bá Vương",
+          "range": "all",
+          "description": "Black-red Armament coating and Conqueror's Haki shockwave ring.",
+          "vfx": ["impactFrame.blackFlash", "shockwave.climax", "screenShake.heavy"],
+          "hitStop": "climaxFrames"
+        }
+      ]
+    }
+  }
+}

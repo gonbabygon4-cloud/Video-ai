@@ -1,0 +1,53 @@
+{
+  "fps": 30,
+  "referenceFps": 24,
+  "camera": {
+    "zoomPunch": {
+      "light": { "peakScale": 1.05, "inFrames": 3, "outFrames": 12 },
+      "heavy": { "peakScale": 1.13, "inFrames": 4, "outFrames": 20 }
+    },
+    "screenShake": {
+      "light": { "amplitudePx": 10, "durationFrames": 10, "freqX": 2.9, "freqY": 3.7 },
+      "medium": { "amplitudePx": 16, "durationFrames": 16, "freqX": 3.1, "freqY": 3.9 },
+      "heavy": { "amplitudePx": 26, "durationFrames": 26, "freqX": 3.4, "freqY": 4.2 }
+    },
+    "whipPan": {
+      "fast": { "durationFrames": 6, "easing": "cubic-bezier(0.16, 1, 0.3, 1)", "blurPx": 12 },
+      "medium": { "durationFrames": 10, "easing": "cubic-bezier(0.22, 1, 0.36, 1)", "blurPx": 8 }
+    },
+    "dutchAngle": {
+      "tensionDeg": -4,
+      "actionDeg": 6
+    }
+  },
+  "timing": {
+    "hitStop": {
+      "jabFrames": 2,
+      "heavyFrames": 4,
+      "climaxFrames": 7
+    },
+    "slowMotion": {
+      "factor": 0.35,
+      "defaultDurationFrames": 18
+    }
+  },
+  "vfx": {
+    "impactFrame": {
+      "flashWhite": { "color": "#ffffff", "durationFrames": 2, "opacity": 0.85 },
+      "flashCyan": { "color": "#e0f2fe", "durationFrames": 3, "opacity": 0.72 },
+      "blackFlash": { "bgColor": "#09090b", "accentColor": "#ef4444", "durationFrames": 3 }
+    },
+    "speedLines": {
+      "dash": { "count": 6, "strokeWidth": 3, "color": "#f8fafc", "opacity": 0.42 },
+      "extreme": { "count": 12, "strokeWidth": 4, "color": "#7dd3fc", "opacity": 0.58 }
+    },
+    "shockwave": {
+      "standard": { "startRadius": 18, "endRadius": 175, "durationFrames": 24, "strokeWidth": 10, "color": "#e0f2fe" },
+      "climax": { "startRadius": 24, "endRadius": 300, "durationFrames": 30, "strokeWidth": 16, "color": "#38bdf8" }
+    },
+    "groundCrack": {
+      "small": { "radius": 38, "lines": 5, "color": "#1e293b" },
+      "heavy": { "radius": 92, "lines": 9, "color": "#0f172a" }
+    }
+  }
+}
