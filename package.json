@@ -7,6 +7,7 @@
     "build": "remotion bundle src/index.ts",
     "render": "remotion render src/index.ts FightDemo out/fight-demo.mp4",
     "render:epic": "remotion render src/index.ts EpicCombat10s out/epic-combat-10s.mp4",
+    "render:blackflash": "remotion render src/index.ts ItadoriVsLuffyGear3 out/itadori-vs-luffy-gear3.mp4",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
